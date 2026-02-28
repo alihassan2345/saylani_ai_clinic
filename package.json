@@ -1,0 +1,34 @@
+{
+  "name": "saylani-ai-clinic-grand-hackathon",
+  "version": "1.0.0",
+  "description": "AI-Powered Clinic Management SaaS Platform - MERN Stack Application",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd backend && npm run dev",
+    "client": "cd frontend && npm run dev",
+    "install-all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "build": "cd frontend && npm run build",
+    "start": "cd backend && npm start"
+  },
+  "keywords": [
+    "clinic-management",
+    "healthcare",
+    "ai-diagnosis",
+    "mern-stack",
+    "saas",
+    "saylani-hackathon"
+  ],
+  "author": "Saylani AI Clinic Hackathon Team",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/saylani-ai-clinic-grand-hackathon.git"
+  }
+}
